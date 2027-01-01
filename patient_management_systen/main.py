@@ -157,4 +157,9 @@ def delete_Patient(patient_id:str):
 
     save_data(data)
 
+<<<<<<< HEAD
     return JSONResponse(status_code=200,content={'message':'Patient deleted'})
+=======
+    return JSONResponse(status_code=200,content={'message':'Patient deleted'})
+
+>>>>>>> e945683d8e6ed75aec0ecd10673f9035a6736b36
