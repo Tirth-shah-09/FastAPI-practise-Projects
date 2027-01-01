@@ -1,3 +1,4 @@
 myenv/
 pydantic/
 FastAPI_projects/
+__pycache__/
